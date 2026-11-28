@@ -49,7 +49,8 @@ An end-to-end data analysis of an Australian property dataset (about 5,000 recor
 - Property types are evenly split: Apartment 1,692, Townhouse 1,689 and House 1,619 records (before cleaning).
 - State is not linked to City. Each city appears in all five states about 170 to 220 times, so the State column was treated as unreliable and was not used for conclusions.
 
-[Add more chart images here, one line each: ![Chart name](images/file_name.png)]
+<img width="943" height="618" alt="Screenshot 2026-11-28 004500" src="https://github.com/user-attachments/assets/b9f87f17-1ab4-4007-bebb-0d2a378dd79e" />
+
 
 # Limitations
 - The data appears synthetic, so there are no strong price drivers to find.
